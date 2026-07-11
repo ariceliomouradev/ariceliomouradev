@@ -29,7 +29,7 @@ Reach me out:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=jquery,wordpress,nodejs,angular,tailwindcss,bootstrap,npm,spring&theme=light" />
+    <img src="https://skillicons.dev/icons?i=cypress,jquery,wordpress,nodejs,angular,tailwindcss,bootstrap,npm,spring&theme=light" />
   </a>
 </p>
 
@@ -37,7 +37,7 @@ Reach me out:
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postman,mysql,notion,firebase,git,github,gitlab,figma,webstorm,vscode,eclipse,linux,ubuntu,kali,sublime&theme=light" />
+    <img src="https://skillicons.dev/icons?i=postman,jenkins,mysql,notion,firebase,git,github,gitlab,figma,idea,webstorm,vscode,eclipse,sublime,windows,linux,ubuntu,kali,sublime&theme=light" />
   </a>
 </p>
 
