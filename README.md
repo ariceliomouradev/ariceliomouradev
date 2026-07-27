@@ -1,4 +1,5 @@
-<img width="1584" height="396" alt="Banner Profissional Tecnologia para LinkedIn" src="https://github.com/user-attachments/assets/dda98dbe-9e11-45c1-8925-700880940e79" />
+<img width="1584" height="396" alt="Banner Profissional Tecnologia para LinkedIn" src="https://github.com/user-attachments/assets/7ff7eaa8-62ab-4be2-a30e-a8dd47829d8a" />
+
 
 
 ## About Me
